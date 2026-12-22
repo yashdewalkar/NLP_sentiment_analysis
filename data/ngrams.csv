@@ -1,0 +1,181 @@
+sentiment,n,term,count
+Negative,1,phone,642
+Negative,1,not,636
+Negative,1,samsung,377
+Negative,1,camera,296
+Negative,1,mobile,290
+Negative,1,quality,250
+Negative,1,product,224
+Negative,1,buy,217
+Negative,1,worst,198
+Negative,1,good,190
+Negative,1,amazon,187
+Negative,1,battery,175
+Negative,1,don,175
+Negative,1,no,132
+Negative,1,poor,129
+Negative,1,bad,120
+Negative,1,display,115
+Negative,1,like,111
+Negative,1,screen,110
+Negative,1,return,98
+Negative,2,camera quality,104
+Negative,2,don buy,83
+Negative,2,not good,75
+Negative,2,not working,55
+Negative,2,battery life,45
+Negative,2,quality poor,40
+Negative,2,worst phone,40
+Negative,2,waste money,39
+Negative,2,samsung m12,37
+Negative,2,buy phone,35
+Negative,2,quality not,35
+Negative,2,phone not,34
+Negative,2,not buy,31
+Negative,2,buy samsung,30
+Negative,2,never buy,27
+Negative,2,does not,26
+Negative,2,worst product,24
+Negative,2,camera not,22
+Negative,2,samsung phone,22
+Negative,2,samsung mobile,21
+Negative,3,camera quality poor,28
+Negative,3,don buy phone,19
+Negative,3,quality not good,17
+Negative,3,camera quality not,16
+Negative,3,not working properly,13
+Negative,3,phone don buy,11
+Negative,3,battery life good,10
+Negative,3,camera quality worst,10
+Negative,3,don buy product,10
+Negative,3,media not loaded,10
+Negative,3,never buy samsung,9
+Negative,3,samsung galaxy m12,8
+Negative,3,battery life not,7
+Negative,3,camera not good,7
+Negative,3,don waste money,7
+Negative,3,not good phone,7
+Negative,3,phone not working,7
+Negative,3,samsung m12 mobile,7
+Negative,3,don buy mobile,6
+Negative,3,don buy samsung,6
+Neutral,1,not,297
+Neutral,1,phone,259
+Neutral,1,good,213
+Neutral,1,camera,184
+Neutral,1,quality,123
+Neutral,1,battery,120
+Neutral,1,mobile,105
+Neutral,1,samsung,102
+Neutral,1,average,75
+Neutral,1,price,61
+Neutral,1,better,50
+Neutral,1,heavy,49
+Neutral,1,no,45
+Neutral,1,screen,44
+Neutral,1,display,43
+Neutral,1,performance,43
+Neutral,1,like,39
+Neutral,1,use,38
+Neutral,1,life,35
+Neutral,1,ok,33
+Neutral,2,camera quality,56
+Neutral,2,not good,44
+Neutral,2,battery life,32
+Neutral,2,good phone,26
+Neutral,2,good battery,20
+Neutral,2,quality not,20
+Neutral,2,price range,17
+Neutral,2,camera not,15
+Neutral,2,finger print,15
+Neutral,2,battery backup,14
+Neutral,2,average phone,13
+Neutral,2,good not,12
+Neutral,2,performance not,12
+Neutral,2,does not,11
+Neutral,2,not bad,11
+Neutral,2,not expected,11
+Neutral,2,print reader,11
+Neutral,2,upto mark,11
+Neutral,2,not upto,10
+Neutral,2,phone not,10
+Neutral,3,camera quality not,14
+Neutral,3,finger print reader,10
+Neutral,3,not upto mark,9
+Neutral,3,good battery backup,7
+Neutral,3,quality not good,7
+Neutral,3,battery life good,6
+Neutral,3,camera not good,5
+Neutral,3,good camera quality,5
+Neutral,3,camera quality average,4
+Neutral,3,not good mobile,4
+Neutral,3,not good phone,4
+Neutral,3,6000 mah battery,3
+Neutral,3,battery life awesome,3
+Neutral,3,budget phone not,3
+Neutral,3,camera clarity not,3
+Neutral,3,camera quality poor,3
+Neutral,3,clarity not good,3
+Neutral,3,considering price range,3
+Neutral,3,display good battery,3
+Neutral,3,dual band wifi,3
+Positive,1,good,1074
+Positive,1,phone,978
+Positive,1,battery,596
+Positive,1,camera,594
+Positive,1,not,460
+Positive,1,quality,346
+Positive,1,price,338
+Positive,1,samsung,326
+Positive,1,best,231
+Positive,1,life,226
+Positive,1,mobile,224
+Positive,1,budget,213
+Positive,1,great,208
+Positive,1,product,182
+Positive,1,use,171
+Positive,1,display,167
+Positive,1,overall,157
+Positive,1,range,157
+Positive,1,heavy,140
+Positive,1,nice,140
+Positive,2,battery life,204
+Positive,2,camera quality,145
+Positive,2,price range,94
+Positive,2,budget phone,87
+Positive,2,good phone,83
+Positive,2,value money,82
+Positive,2,good battery,70
+Positive,2,quality good,69
+Positive,2,battery backup,66
+Positive,2,phone good,64
+Positive,2,not good,55
+Positive,2,finger print,53
+Positive,2,camera good,50
+Positive,2,good camera,50
+Positive,2,fingerprint sensor,45
+Positive,2,phone price,45
+Positive,2,refresh rate,42
+Positive,2,galaxy m12,40
+Positive,2,best phone,39
+Positive,2,fingerprint reader,39
+Positive,3,good battery life,36
+Positive,3,camera quality good,35
+Positive,3,battery life good,34
+Positive,3,samsung galaxy m12,29
+Positive,3,media not loaded,23
+Positive,3,good budget phone,20
+Positive,3,camera quality not,19
+Positive,3,phone price range,19
+Positive,3,finger print sensor,17
+Positive,3,6000 mah battery,16
+Positive,3,90hz refresh rate,16
+Positive,3,finger print reader,16
+Positive,3,good camera quality,16
+Positive,3,battery life camera,15
+Positive,3,battery life awesome,14
+Positive,3,best budget phone,14
+Positive,3,best status com,14
+Positive,3,href https www,14
+Positive,3,https www best,14
+Positive,3,www best status,14
